@@ -14,7 +14,7 @@ RUN npm run dist
 #
 # Build backend
 #
-FROM golang:1.27.4-alpine as backend-builder
+FROM golang:1.27.5-alpine as backend-builder
 
 ARG TARGETARCH
 ARG TARGETOS
